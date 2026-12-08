@@ -235,10 +235,32 @@ Pully to washer connection:<img width="496" height="574" alt="image" src="https:
 - Can work in different connection spots if needed.
 - Easy to release.
 
+Ramp planks with measurements:<img width="587" height="457" alt="image" src="https://github.com/user-attachments/assets/657eface-032f-4136-a35d-d31e4d9fdb65" />
+
 ### Dumping Process
 
-1. Empty water.
-2. Hook up pully.
-3. Pully pulls washer.
-4. Outer part is pulled off allowing plastic to fall.
-5. Plastic lands in reusable bag. 
+1. Hook up pully.
+2. Pully pulls washer.
+3. Outer part is pulled off allowing plastic to fall.
+4. Plastic lands in reusable bag. 
+
+# !CHANGE OF PLANS!
+
+We have abandoned the pulley and are now focusing on storage.
+
+## Storage Design
+
+Photo:<img width="1565" height="758" alt="image" src="https://github.com/user-attachments/assets/4985bc9a-03d9-4553-9fb6-5897355665fa" />
+
+### The types of plastic to go in:
+
+- PET/PETE (Water/Soda bottles - polyester fibers)
+- HDPE (Milk Bags)
+- PP (Food containers - Bottle caps)
+- PVC (Pipes)
+
+### Details
+
+- Work with ambassadors to collect plastic.
+- Use 27 gallon yellow tubs to store unclean/clean/and shredded plastic.
+- Shelf is to hold yellow tubs in a 4x3.
